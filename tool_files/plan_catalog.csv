@@ -1,0 +1,61 @@
+skill,item,type,effort
+sql,Practice SQL joins and aggregations on a free public dataset (SQLZoo or Mode SQL tutorial),project,low
+sql,IST 328 Database Management Systems,course,medium
+excel,Rebuild a club or personal budget in Excel using XLOOKUP and pivot tables,project,low
+excel,BUS 215 Applied Excel for Data-Driven Decision Making,course,medium
+pivot tables,Summarize a public sales dataset with pivot tables and slicers,project,low
+power query,Clean a messy public dataset with Power Query in Excel or Power BI,project,low
+power bi,Microsoft Learn Power BI learning paths (free),project,low
+power bi,Microsoft PL-300 Power BI Data Analyst certification,certification,high
+tableau,BSAN 420 Data Visualization in Business,course,medium
+tableau,Tableau Desktop Foundations certification,certification,medium
+looker,Rebuild one marketing report in Google Looker Studio (free),project,low
+alteryx,Alteryx SparkED free student license and Designer Core learning path,project,low
+alteryx,Alteryx Designer Core certification,certification,high
+data visualization,BSAN 420 Data Visualization in Business,course,medium
+dashboards,Build a dashboard from a public dataset and add it to your portfolio,project,medium
+python,Kaggle Learn Python course (free),project,low
+python,Clean and analyze a public dataset in pandas and post the notebook on GitHub,project,medium
+r,R for Data Science free online book: work through the first 8 chapters,project,low
+r,BSAN 417 Introduction to Statistical Modeling,course,medium
+statistics,BSAN 202 Statistics,course,medium
+regression,BSAN 417 Introduction to Statistical Modeling,course,medium
+hypothesis testing,Run a t-test and a chi-square test on a public dataset and explain the results in plain language,project,low
+predictive analytics,BSAN 405 Advanced Business Analytics,course,high
+git,Put two class projects in a public GitHub repository with a README,project,low
+jira,Track a class or club project on a free Jira board with weekly sprints,project,low
+communication,BUS 205 Business Writing and Communication,course,low
+communication,Join a campus public-speaking club such as Toastmasters,club,low
+presentation,Present a class project at a student org meeting or case competition,project,low
+requirements gathering,Write 5 user stories with acceptance criteria for a campus or club process,project,low
+requirements gathering,IST 335 System Analysis and Design,course,medium
+user stories,Write 5 user stories with acceptance criteria for a campus or club process,project,low
+process mapping,IST 335 System Analysis and Design,course,medium
+healthcare,Join a healthcare business or pre-health student organization,club,low
+business analytics,BSAN 230 or IST 230 introduction course,course,low
+business analytics,BSAN 310 Introduction to Business Analytics,course,medium
+information systems,BSAN 230 or IST 230 introduction course,course,low
+sap,IST 404 Managing Enterprise Systems (ERP systems; SAP),course,medium
+sap,SAP Learning Hub: S/4HANA Sourcing and Procurement (MM) or Sales (SD) learning journey,certification,high
+s&op,Read the ASCM S&OP overview and sit in on (or recreate) one monthly S&OP cycle,project,low
+supply chain,SCM 325 Principles of Operations and Supply Chain Management,course,medium
+logistics,SCM 403 Inventory Transportation and Warehouse Planning,course,medium
+inventory,SCM 403 Inventory Transportation and Warehouse Planning,course,medium
+forecasting,SCM 461 Supply Chain Analytics,course,high
+procurement,SCM 330 Procurement and Supplier Management,course,medium
+cpim,Join ASCM as a student member and start CPIM Part 1 prep,certification,high
+apics,Join ASCM as a student member and start CPIM Part 1 prep,certification,high
+project management,SCM 412 Managing Large Projects,course,medium
+gaap,Free GAAP basics course plus 20 practice journal entries,project,low
+gaap,Intermediate Accounting II (next course in the KU accounting sequence),course,medium
+audit procedures,Auditing course in the KU accounting major,course,medium
+auditing,Auditing course in the KU accounting major,course,medium
+internal controls,Auditing course in the KU accounting major,course,medium
+public accounting,Attend accounting firm recruiting events and apply to summer leadership programs,project,low
+public accounting,ACCT 230 Introduction to the Accounting Profession,course,low
+internship,BUS 210 Career Management and Planning,course,low
+internship,Meet with the business career center to build a target list of summer internships,project,low
+cpa,Map out the 150 credit hours with an advisor (for example through the KU Master of Accountancy),project,low
+google analytics,Google Analytics 4 certification (Skillshop; free),certification,low
+klaviyo,Klaviyo Academy free courses,project,low
+segmentation,Build customer segments (RFM) from a public e-commerce dataset in Sheets or SQL,project,medium

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Virtual environment
+.venv/
+
+rag_files/
+kiki_step1.py
+kiki_step2.py
+kiki_step3.py
+kiki_step4.py
+build_faiss_index.py
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/
+
+# PyCharm
+.idea/

@@ -1,0 +1,13 @@
+streamlit
+python-dotenv
+openai
+langchain>=1.0
+langchain-openai
+langchain-community
+langchain-text-splitters
+faiss-cpu
+pandas
+requests
+beautifulsoup4
+pypdf
+python-docx

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="380" viewBox="0 0 1100 380" role="img" aria-labelledby="title desc">
+  <title id="title">College Career Coach logo</title>
+  <desc id="desc">A navy graduation cap and gold tassel above a winding light blue career path and briefcase, beside the words College Career Coach.</desc>
+  <defs>
+    <linearGradient id="road" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#43B8DF"/><stop offset="1" stop-color="#1B5A91"/>
+    </linearGradient>
+  </defs>
+  <!-- Career pathway icon -->
+  <g transform="translate(28 26)">
+    <path d="M42 285 C60 215 94 186 160 175 C117 216 118 263 204 300 C141 308 75 306 42 285Z" fill="url(#road)"/>
+    <path d="M80 270 C91 237 112 216 144 202 C126 243 146 275 182 292" fill="none" stroke="#E9F7FC" stroke-width="8" stroke-linecap="round"/>
+    <path d="M134 244 Q157 263 185 270" fill="none" stroke="#E9F7FC" stroke-width="7" stroke-linecap="round"/>
+    <!-- Briefcase -->
+    <rect x="143" y="176" width="87" height="57" rx="9" fill="#16365F"/>
+    <path d="M168 176 V165 Q168 157 176 157 H197 Q205 157 205 165 V176" fill="none" stroke="#16365F" stroke-width="8"/>
+    <path d="M143 195 Q186 218 230 195" fill="none" stroke="#70BBE0" stroke-width="4"/>
+    <rect x="180" y="202" width="14" height="12" rx="3" fill="#F8B633"/>
+    <!-- Graduation cap -->
+    <path d="M22 105 L173 44 L315 106 L173 168Z" fill="#16365F"/>
+    <path d="M79 139 V183 Q171 217 266 183 V139 L173 176Z" fill="#234D80"/>
+    <path d="M173 168 L173 202" stroke="#0C2C51" stroke-width="4" opacity=".45"/>
+    <path d="M42 114 L42 183" stroke="#F8B633" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="42" cy="183" r="10" fill="#F8B633"/>
+    <path d="M35 190 L49 190 L58 230 Q42 243 26 230Z" fill="#F8B633"/>
+  </g>
+  <!-- Wordmark -->
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="750" letter-spacing="-1.5">
+    <text x="378" y="155" font-size="88" fill="#16365F">College</text>
+    <text x="378" y="247" font-size="76" fill="#2584BD">Career Coach</text>
+  </g>
+  <path d="M380 275 Q700 305 1060 275" fill="none" stroke="#F8B633" stroke-width="10" stroke-linecap="round"/>
+</svg>
