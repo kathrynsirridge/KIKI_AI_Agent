@@ -1,0 +1,33 @@
+DANIEL OKAFOR
+Kansas City, MO | daniel.okafor@example.com | (555) 010-9054 | github.com/dokafor-sample
+
+EDUCATION
+University of Kansas, School of Business, Lawrence, KS
+Bachelor of Science in Information Systems, Minor in Supply Chain Management | Expected May 2027
+GPA: 3.29
+Relevant coursework: ERP Systems (SAP S/4HANA), Supply Chain Analytics, Database Management, Systems Analysis and Design, Operations Management
+
+EXPERIENCE
+Supply Chain Intern, Heartland Freight Partners (fictional), Lenexa, KS | May 2026 – Aug 2026
+- Tracked late inbound shipments in a shared Excel file and emailed carriers for updated arrival dates
+- Mapped the current purchase-order approval process in Visio; found 2 approval steps that duplicated each other
+- Sat in on weekly S&OP meetings and took notes for the planning manager
+
+IT Help Desk Technician, KU Technology Service Center | Sep 2024 – May 2026
+- Resolved 15–25 tickets a shift (password resets, VPN, printer setup) in ServiceNow
+- Wrote 8 knowledge-base articles that lowered repeat tickets for VPN setup
+
+PROJECTS
+SAP Order-to-Cash Simulation, ERP Systems course | Spring 2026
+- Ran a full order-to-cash cycle in SAP S/4HANA (sales order, delivery, billing, payment) as part of a 3-person team
+
+Inventory Database, Database Management course | Fall 2025
+- Designed a MySQL database (7 tables) for a mock warehouse and wrote queries for stock-level reports
+
+ACTIVITIES
+Member, KU Supply Chain Club | 2025 – Present
+Volunteer, Harvesters Community Food Network (sorting and packing) | 2024 – Present
+
+SKILLS
+SAP S/4HANA (coursework), MySQL, Excel (VLOOKUP, conditional formatting), Microsoft Visio, ServiceNow, Power BI (self-taught, 1 personal project)
+Customer service, process mapping, documentation

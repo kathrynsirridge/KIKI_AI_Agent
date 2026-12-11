@@ -1,0 +1,36 @@
+MAYA CHEN
+Lawrence, KS | maya.chen@example.com | (555) 010-4412 | linkedin.com/in/maya-chen-sample
+
+EDUCATION
+University of Kansas, School of Business, Lawrence, KS
+Bachelor of Science in Business Analytics, Minor in Economics | Expected May 2027
+GPA: 3.71 | Dean's List (4 semesters)
+Relevant coursework: Data Visualization (BSAN 420), GenAI for Business Insight (BSAN 400), Database Management, Business Statistics, Predictive Modeling, ERP Systems (SAP S/4HANA)
+
+EXPERIENCE
+Data Analytics Intern, Prairie Grain Cooperative (fictional), Topeka, KS | May 2026 – Aug 2026
+- Wrote PostgreSQL queries joining 6 tables to track weekly grain intake across 14 elevator locations
+- Built a Tableau dashboard of intake vs. capacity used by 3 regional managers in weekly meetings
+- Cleaned 2 years of scale-ticket data in Python (pandas), cutting duplicate records by 18%
+- Presented findings on seasonal bottlenecks to the operations director and 5 site managers
+
+Student Assistant, KU Business Career Center, Lawrence, KS | Aug 2025 – Present
+- Maintain an Excel tracker (pivot tables, XLOOKUP) of 400+ employer contacts and event sign-ups
+- Answer student questions about drop-in hours and route them to the right advisor
+
+PROJECTS
+Retail Sales Forecast, Predictive Modeling course | Spring 2026
+- Built a linear regression and a random forest model in Python (scikit-learn) on 3 years of store sales
+- Random forest lowered forecast error (MAPE) from 14% to 9% compared with last year's naive forecast
+
+Campus Dining Survey Dashboard, Data Visualization course | Fall 2026
+- Designed a Tableau story of 1,200 survey responses; team of 4, I owned the data prep and calculated fields
+
+LEADERSHIP & ACTIVITIES
+Vice President, KU Analytics Club | 2025 – Present
+- Organize 6 workshops a semester (SQL, Tableau, Python basics); average attendance 35 students
+
+SKILLS
+Technical: SQL (PostgreSQL), Python (pandas, scikit-learn), Tableau, Excel (pivot tables, XLOOKUP), SAP S/4HANA (coursework), Git
+Soft: presenting to managers, workshop teaching, teamwork
+Certifications: Tableau Desktop Foundations (in progress)

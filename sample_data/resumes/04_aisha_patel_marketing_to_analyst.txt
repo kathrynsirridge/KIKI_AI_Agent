@@ -1,0 +1,29 @@
+AISHA PATEL
+Lawrence, KS | aisha.patel@example.com | (555) 010-2290 | portfolio: aishapatel-sample.example.com
+
+EDUCATION
+University of Kansas, School of Business, Lawrence, KS
+Bachelor of Science in Marketing | Expected December 2027
+GPA: 3.58
+Relevant coursework: Marketing Research, Consumer Behavior, Digital Marketing, Business Statistics, Introduction to Business Analytics (R)
+
+EXPERIENCE
+Social Media & Marketing Intern, Jayhawk Coffee Roasters (fictional), Lawrence, KS | Jan 2026 – May 2026
+- Planned and posted 4 Instagram and TikTok posts a week; followers grew from 2,100 to 3,400 in one semester
+- Pulled weekly engagement numbers from Meta Business Suite into a Google Sheets report for the owner
+- Ran an A/B test on two email subject lines in Mailchimp; the winning line raised open rate from 22% to 29%
+
+Marketing Research Team Project, Marketing Research course | Fall 2025
+- Wrote a 15-question Qualtrics survey and collected 310 responses from KU students about meal-kit services
+- Ran cross-tabs and a chi-square test in R; presented 3 recommendations to a local business owner
+
+Front Desk Associate, Ambler Student Recreation Fitness Center, KU | Aug 2024 – Dec 2025
+- Checked in 300+ members a shift and handled membership questions and complaints
+
+LEADERSHIP
+Director of Events, KU American Marketing Association | 2025 – Present
+- Plan 3 speaker events a semester; coordinate with company recruiters on dates and room booking
+
+SKILLS
+Google Sheets, Excel (basic), R (coursework), Qualtrics, Mailchimp, Meta Business Suite, Canva, Google Analytics 4 (certified)
+Writing, presenting, event planning, working with clients

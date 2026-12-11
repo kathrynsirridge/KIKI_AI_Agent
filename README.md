@@ -90,9 +90,11 @@ The repo includes a ready-built index in `faiss_index/` with the career referenc
 
 Then run `streamlit run app.py`. The terminal shows, for each question, the retrieved chunks, every tool call with its arguments, each tool's result and the final answer.
 
-**Before you ask for a skill gap:** the repo does not include a resume or job descriptions. In the app's sidebar, pick *Resume* and upload one resume, then pick *Job description* and upload a posting. Uploads are saved in a `rag_files/` folder that the app creates the first time, and they work with the tools right away. Then try *"How do I compare to the job I uploaded?"*
+**Before you ask for a skill gap:** Kiki needs a resume and at least one job description. Sample files are in `sample_data/` (all fictional students and companies). In the app's sidebar, pick *Resume* and upload one file from `sample_data/resumes/` (each resume comes as PDF, DOCX and TXT), then pick *Job description* and upload one or more files from `sample_data/job_descriptions/`. Uploads are saved in a `rag_files/` folder that the app creates the first time, and they work with the tools right away. Then try *"How do I compare to the data analyst intern job?"*
 
-**Project files:** `app.py` (Streamlit interface) · `kiki_step5.py` (agent, system prompt, RAG retrieval) · `kiki_tools.py` (the eight agent tools) · `skill_extractor.py` (reads skills from a posting and checks the resume) · `document_tools.py` (reads and saves uploads) · `faiss_index/` (prebuilt document vector store) · `tool_files/plan_catalog.csv` (semester plan catalog) · `images/logo.svg` (app logo) · `requirements.txt` (dependencies)
+Good pairs to try: Maya Chen (business analytics senior) with `jd_03_data_analyst_intern`, Jordan Reyes (accounting junior) with `jd_02_audit_associate`, Daniel Okafor (information systems senior) with `jd_05_supply_chain_analyst`. `edge_not_a_job_posting.md` is club meeting notes, there to test that `skill_gap` says it can't find any job skills instead of making some up.
+
+**Project files:** `app.py` (Streamlit interface) · `kiki_step5.py` (agent, system prompt, RAG retrieval) · `kiki_tools.py` (the eight agent tools) · `skill_extractor.py` (reads skills from a posting and checks the resume) · `document_tools.py` (reads and saves uploads) · `faiss_index/` (prebuilt document vector store) · `tool_files/plan_catalog.csv` (semester plan catalog) · `sample_data/` (fictional resumes and job descriptions for testing) · `images/logo.svg` (app logo) · `requirements.txt` (dependencies)
 
 ---
 
