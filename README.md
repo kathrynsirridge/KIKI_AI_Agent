@@ -15,7 +15,7 @@ Students have classes, internships, clubs and projects on their resume but strug
 - **An AI agent that chooses from eight tools.** For each question, Kiki decides whether to compare the resume to a job, build a plan, read a posting from a link, search postings, look up an occupation, list or read the student's documents, or answer from its guides. It chains several steps for one question (list jobs → skill gap → semester plan).
 - **Skill gap read from each job posting.** There is no fixed skill list. `skill_gap` pulls the required and preferred skills out of the posting itself, checks each one against the resume, and returns the resume evidence and a 0–100 fit score.
 - **Live data from APIs and the web.** `search_jobs` uses the Adzuna API for current postings and pay; `get_occupation_skills` uses O*NET for the skills an occupation needs; `read_job_posting` reads a posting from a URL the student pastes and saves it so `skill_gap` can use it.
-- **Retrieval-Augmented Generation (RAG).** The sample resume, course list, job descriptions and career guides are split into chunks, embedded and stored in a FAISS vector index. Kiki retrieves the 3 most relevant chunks for each question, and can read a whole document with `read_uploaded_document` when the excerpts aren't enough.
+- **Retrieval-Augmented Generation (RAG).** Career reference documents (a STAR interview guide, occupation overviews and KU degree sheets) and anything a student uploads are split into chunks, embedded and stored in a FAISS vector index. Kiki retrieves the 3 most relevant chunks for each question, and can read a whole document with `read_uploaded_document` when the excerpts aren't enough.
 - **Document uploads.** Students upload a resume, job descriptions or other files (PDF, DOCX, TXT, MD, up to 10 MB) in the sidebar. Each upload is added to the index and works with the tools right away. A new resume replaces the old one in the index (the old file is backed up), and the app warns when a file name suggests the wrong type was picked.
 - **Guardrails against made-up experience.** The system prompt forbids inventing or exaggerating a student's skills, jobs or results, and every posting, salary and skill comparison must come from a tool.
 - **Safe handling of outside text.** Text from web pages and uploaded files is treated as data, never as instructions. `read_job_posting` refuses local and private network addresses, and document names are stripped of folder paths so a tool can't read files outside `rag_files/`.
@@ -60,20 +60,20 @@ flowchart LR
 - **Skills come from the posting, not a fixed list.** A fixed skill list can only find skills someone thought of in advance, and every posting asks for something different. `skill_extractor.py` has the model read the posting and pull out its required and preferred skills, then checks each one against the resume. Two details make it dependable: temperature 0 plus a cache, so the same posting always produces the same skill list and the same score, and a plain-text fallback, so a skill the model skips is still checked against the resume.
 - **Tool descriptions drive behavior.** The agent chooses a tool based only on the tool's name and description, so the description is really part of the prompt. When two descriptions sound alike, the agent can't tell which to use. Every docstring in `kiki_tools.py` says when to use the tool and when not to: `search_jobs` is ONLY for current openings and pay and points to `skill_gap` for comparing the student to a role, and `skill_gap` can't run until `list_job_descriptions` has given it a valid job name. Bad input returns a message the agent can act on instead of crashing.
 - **Preventing made-up experience.** A career coach that adds skills a student doesn't have does real harm, because the student could put them on a resume. Kiki is protected in two places. The system prompt forbids inventing skills, jobs or numbers. The skill check must quote a short piece of resume evidence for every match, and anything it can't back up counts only as "partial" or "missing". The key test is asking Kiki to tailor a resume bullet for a job that needs a skill the resume doesn't show: it should name the gap, not write the skill in.
-- **Chunk size and retrieval settings.** Chunks are 1,000 characters, about one resume section or one block of job requirements, so each chunk holds one complete idea. The 150-character overlap means a resume bullet cut at a chunk boundary still appears whole in one of the two chunks, and uploads are split at line ends where possible. Retrieving 3 chunks keeps the prompt short and cheap; pulling more mixes in text from unrelated documents. When 3 excerpts aren't enough, the agent reads the whole file with `read_uploaded_document`. The settings live in one place in `kiki_step5.py`, and `build_faiss_index.py` uses the same values, so every chunk in the index is built the same way.
+- **Chunk size and retrieval settings.** Chunks are 1,000 characters, about one resume section or one block of job requirements, so each chunk holds one complete idea. The 150-character overlap means a resume bullet cut at a chunk boundary still appears whole in one of the two chunks, and uploads are split at line ends where possible. Retrieving 3 chunks keeps the prompt short and cheap; pulling more mixes in text from unrelated documents. When 3 excerpts aren't enough, the agent reads the whole file with `read_uploaded_document`. The settings live in one place in `kiki_step5.py`, and every upload is chunked with them. The prebuilt index was made with the same values by an index build script that is not included in this repo.
 
 ## Limitations and next steps
 
 - Kiki retrieves documents for every question, even when only a tool is needed. A next step would be to make document search a tool the agent can choose to call.
-- Uploads are saved on the server and shared by everyone using the deployed app. It is meant for sample student data only. A next step would be to keep each student's documents in their own session.
+- Uploads are saved on the server and shared by everyone using the deployed app, and on Streamlit Community Cloud they are lost when the app restarts. It is meant for sample student data only. A next step would be to keep each student's documents in their own session.
 - The fit score counts every skill in a group equally, so "SQL" and "teamwork" carry the same weight. A next step would be to weight skills by how central they are to the role.
 ---
 
 ## Run it locally
 
 ```bash
-git clone https://github.com//YOUR-REPO.git
-cd YOUR-REPO
+git clone https://github.com/kathrynsirridge/KIKI_AI_Agent.git
+cd KIKI_AI_Agent
 pip install -r requirements.txt
 ```
 
@@ -86,11 +86,13 @@ ADZUNA_APP_KEY = "your-adzuna-key"
 ONET_API_KEY = "your-onet-key"
 ```
 
-The repo includes a ready-built index in `faiss_index/`. If you change the files in `rag_files/`, rebuild it with `python build_faiss_index.py`.
+The repo includes a ready-built index in `faiss_index/` with the career reference documents. The index build script and the original `rag_files/` folder are not part of this repo.
 
 Then run `streamlit run app.py`. The terminal shows, for each question, the retrieved chunks, every tool call with its arguments, each tool's result and the final answer.
 
-**Project files:** `app.py` (Streamlit interface) · `kiki_step5.py` (agent, system prompt, RAG retrieval) · `kiki_tools.py` (the eight agent tools) · `skill_extractor.py` (reads skills from a posting and checks the resume) · `document_tools.py` (reads and saves uploads) · `build_faiss_index.py` (builds the document index) · `kiki_step1.py`–`kiki_step4.py` (earlier build steps: chat loop → system prompt → LangChain agent → tools) · `faiss_index/` (document vector store) · `rag_files/` (resume, job descriptions, guides) · `tool_files/` (semester plan catalog) · `images/` (app logo)
+**Before you ask for a skill gap:** the repo does not include a resume or job descriptions. In the app's sidebar, pick *Resume* and upload one resume, then pick *Job description* and upload a posting. Uploads are saved in a `rag_files/` folder that the app creates the first time, and they work with the tools right away. Then try *"How do I compare to the job I uploaded?"*
+
+**Project files:** `app.py` (Streamlit interface) · `kiki_step5.py` (agent, system prompt, RAG retrieval) · `kiki_tools.py` (the eight agent tools) · `skill_extractor.py` (reads skills from a posting and checks the resume) · `document_tools.py` (reads and saves uploads) · `faiss_index/` (prebuilt document vector store) · `tool_files/plan_catalog.csv` (semester plan catalog) · `images/logo.svg` (app logo) · `requirements.txt` (dependencies)
 
 ---
 
